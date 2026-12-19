@@ -1,8 +1,8 @@
 # Tiny Tapeout project information
 project:
   title:        "1-bit serial CPU"      # Project title
-  author:       ""      # Your name
-  discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
+  author:       "Dunvillel"      # Your name
+  discord:      "Dunvillel-DL"      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
   description:  "Bit-serial CPU: 10-bit registers built from single-bit shift registers, 19 instructions, tiny ROM"      # One line description of what your project does
   language:     "SystemVerilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz:     100000       # Clock frequency in Hz (or 0 if not applicable)
